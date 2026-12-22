@@ -18,8 +18,8 @@ const Thyaen = {
   pronouns: "he" | "him",
   code: [Python, Java, C#],
   tools: [Docker],
-  system: [Linux, Windows, MacOS],
-  challenge: "Doing an intelligent content-extractor & ATS-scorer"
+  system: [Linux, Windows, macOS],
+  challenge: "Teaching an AI to teach, not just hand out answers"
 }
 ```
 
