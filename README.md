@@ -19,7 +19,7 @@ const Thyaen = {
   code: [Python, Java, C#],
   tools: [Docker],
   system: [Linux, Windows, MacOS],
-  challenge: "Teaching an AI to teach, not just hand out answers"
+  challenge: "Teaching an AI to teach"
 }
 ```
 
